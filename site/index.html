@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <!--[if IE]>
+    	<link rel="stylesheet" type="text/css" href="css/ie.css" />
+    <![endif]-->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sura</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- SCRIPT -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" class="google-captcha"></script>
+    <script type="text/javascript">
+    if (location.protocol != 'https:')
+      {
+      location.href = 'https:' + window.location.href.substring(window.location.protocol.length);
+      }
+    </script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126808535-1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-126808535-1');
+    </script>
+    <meta name="description" content="Aquí encontrararemos juntos oportunidades para el entorno de tu empresa." />
+
+    <!-- Open Graph data -->
+    <meta property="og:title" content="Empresariosura.com" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://empresariosura.com/" />
+    <meta property="og:image" content="https://empresariosura.com/testing-01.jpg" />
+    <meta property="og:description" content="Aquí encontrararemos juntos oportunidades para el entorno de tu empresa." />
+    <!-- <meta property="og:site_name" content="Site Name, i.e. Moz" /meta property="fb:admins" content="Facebook numeric ID" /> -->
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NFJVS8G');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css"> -->
+  </head>
+  <body onLoad="window_onload()" onmouseover="removemute()">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJVS8G"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div id="preloader">
+      <div id="loader-img">
+        <div id="loader"></div>
+      </div>
+      <div id="panel_left" class='loader-section section-left'></div>
+      <div id="panel_right" class='loader-section section-right'></div>
+    </div>
+    <div class="general">
+      <section class="header">
+        <div class="row-fluid">
+          <div class="logos col-md-12">
+              <a href="/"><img src="images/logo.svg" alt="" class="animated fadeIn delay-3s"></a>
+          </div>
+        </div>
+        <div class="row-fluid">
+          <div class="seguros col-md-12">
+              SEGUROS
+          </div>
+        </div>
+      </section>
+      <section class="cuerpo">
+        <video id="myVideo" class="hidden-xs" preload="metadata">
+
+         Your browser does not support HTML5 video.
+        </video>
+        <video muted autoplay loop class="hidden-xs videoloop">
+          <source src="video/SURA_Landig_INICIO-LOOP.mp4" type="video/mp4">
+        </video>
+        <video id="myVideo2" preload="auto"  class="videomobile visible-xs" controls>
+         <source src="video/SURA_LandingForm_3Sep_mobile.mp4" type="video/mp4">
+         Your browser does not support HTML5 video.
+        </video>
+        <!-- <center><img src="testing-01.jpg" alt="" class="visible-xs" style="width: 100%;"> </center> -->
+        <div class="plavideo hidden-xs">
+          <div class="imagen_play">
+            <img src="images/Boton-PLAY.png" alt="" class="btmplay">
+            <br>
+            <img src="images/Boton_click_aqui.png" alt="" class="hazlick" onclick="playvideo(), dataLayer.push({ 'accion': 'Clic','event': 'form-landing-empresas','etiqueta': 'Boton-inicio'});">
+          </div>
+        </div>
+        <div class="procesos" id="procesos">
+          <!-- <img src="images/proceso_3_03.png" alt=""> -->
+        </div>
+        <form class="" action="index.html" method="post" onsubmit="return recaptcha(this)">
+          <div class="formulario stage_1 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                    Nombre y apellido del empresario*
+                </div>
+                <div class="campo">
+                    <input type="text" name="nombre" id="nombre" value=""  autocomplete="off" onfocusout="texto_validacion(this)"  onkeypress="return soloLetras(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Nombre-empresario'});">
+                </div>
+              </div>
+              <!-- <div class="inputs">
+                <div class="title color_title">
+                    Apellido del empresario*
+                </div>
+                <div class="campo">
+                    <input type="text" name="apellido" id="apellido"  value="" autocomplete="off" onfocusout="texto_validacion(this)"  onkeypress="return soloLetras(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Apellido-empresario'});">
+                </div>
+              </div> -->
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(1), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-empresario'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="formulario stage_2 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                    Correo del empresario*
+                </div>
+                <div class="campo">
+                    <input type="email" name="correo" id="correo" value="" autocomplete="off" required onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Correo-electronico'});">
+                </div>
+              </div>
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(2), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-correo'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a onclick="validador(2)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+                <!-- <input type="submit" name="" onclick="validador(2)" value=""> -->
+              </div>
+            </div>
+
+          </div>
+          <div class="formulario stage_3 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                    Nombre de la empresa o razón social*
+                </div>
+                <div class="campo">
+                    <input type="text" name="empresa" id="empresa" value="" autocomplete="off" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Nombre-empresa'});">
+                </div>
+              </div>
+              <div class="inputs">
+                <div class="title color_title">
+                    Documento de identificación (NIT o C.C)* sin código de verificación
+                </div>
+                <div class="campo">
+                    <input type="text" name="nit_empresa" id="nit_empresa" value="" autocomplete="off" onfocusout="numero_validacion(this),validar_nit_lenght()" onkeypress="return solonumero(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Documento-empresa'});">
+                </div>
+              </div>
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(3), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Seguiente-en-paso-empresa'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(3)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+              </div>
+            </div>
+
+          </div>
+          <div class="formulario stage_4 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                    Nombre del asesor. Si no tienes,<br><span class="hidden-xs">da clic en siguiente</span><span class="visible-xs">omite este campo</span>
+                </div>
+                <div class="campo">
+                    <input type="text" id="asesor" name="asesor" onfocusout="validar_lleno()" value="" autocomplete="off"  onkeypress="return soloLetras(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Asesor'});">
+                </div>
+              </div>
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(4), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-asesor'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(4)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+              </div>
+            </div>
+
+          </div>
+          <div class="formulario stage_5 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                    Cuéntanos sobre cuáles de estos temas quisieras recibir información
+                </div>
+                <div class="campo">
+                  <label class="container">Cambios del consumidor
+                  <input type="checkbox" name="interes1" class="interes interes1" value="consumidor" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Interes-consumidor'});">
+                  <span class="checkmark"></span>
+                  </label>
+                  <label class="container">Reputación
+                  <input type="checkbox" name="interes2" class="interes interes2" value="reputacion" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Interes-reputacion'});">
+                  <span class="checkmark"></span>
+                  </label>
+                  <label class="container">Talento humano
+                  <input type="checkbox" name="interes3" class="interes interes3" value="talento" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Interes-talentohumano'});">
+                  <span class="checkmark"></span>
+                  </label>
+                  <label class="container">Transformación digital
+                  <input type="checkbox" name="interes4" class="interes interes4" value="transformacion" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Interes-transformaciondigital'});">
+                  <span class="checkmark"></span>
+                  </label>
+                  <label class="container">Finanzas
+                  <input type="checkbox" name="interes5" class="interes interes5" value="finanzas"  onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Interes-finanzas'});">
+                  <span class="checkmark"></span>
+                  </label>
+                </div>
+              </div>
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(5), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-intereses'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(5)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+              </div>
+            </div>
+          </div>
+          <div class="formulario stage_6 disable animated bounceInLeft">
+            <div class="pasos">
+                <div class="inputs">
+                  <div class="title color_title">
+                      Número de empleados*
+                  </div>
+                  <div class="campo">
+                    <!-- <select class="" id="numero_empleado" name="numero_empleado">
+                      <option disabled selected>Selecciona un número de empleados</option>
+                      <option value="1-10">Entre 1 y 10 empleados</option>
+                      <option value="11-20">Entre 11 y 20 empleados</option>
+                      <option value="21-200">Entre 21 y 200 empleados</option>
+                      <option value="201">Más de 201 empleados</option>
+                    </select>
+                  </div> -->
+                      <input type="text" id="numero_empleado" name="numero_empleado" value="" onfocusout="numero_validacion(this)" autocomplete="off" onkeypress="return solonumero(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Numero-empleados'});">
+                  </div>
+                <div class="inputs">
+                  <div class="title color_title">
+                      Ciudad*
+                  </div>
+                  <div class="campo ui-widget">
+                      <!-- <input type="text" id="ciudad" name="ciudad" value="" autocomplete="off" onkeypress="return soloLetras(event)"> -->
+
+                      <select  id="ciudad" name="ciudad" onchange="ciudad_mobile(this)" class="required" onclick="dataLayer.push({ 'accion': 'desplegar','event': 'form-landing-empresas','etiqueta': 'ciudad'});">
+                        <option value="0" selected disabled>Escoge una ciudad.</option>
+                        <option value="Apartadó">Apartadó</option>
+                        <option value="Armenia">Armenia</option>
+                        <option value="Barranquilla">Barranquilla</option>
+                        <option value="Bogotá">Bogotá</option>
+                        <option value="Bucaramanga">Bucaramanga</option>
+                        <option value="Buga">Buga</option>
+                        <option value="Buenavista">Buenavista</option>
+                        <option value="Cali">Cali</option>
+                        <option value="Calarcá">Calarcá</option>
+                        <option value="Cartagena">Cartagena</option>
+                        <option value="Cartago">Cartago</option>
+                          <option value="Carmen de vivoral">Carmen de vivoral</option>
+                          <option value="Circasia">Circasia</option>
+                          <option value="Córdoba">Córdoba</option>
+                          <option value="Copacabana">Copacabana</option>
+                        <option value="Cúcuta">Cúcuta</option>
+                        <option value="Duitama">Duitama</option>
+                        <option value="El espinal">El espinal</option>
+                        <option value="Facatativá">Facatativá</option>
+                        <option value="Filandia">Filandia</option>
+                        <option value="Fusagasugá">Fusagasugá</option>
+                        <option value="Génova">Génova</option>
+                        <option value="Girardota">Girardota </option>
+                        <option value="Ibagué">Ibagué</option>
+                        <option value="La Tebaida">La Tebaida</option>
+                        <option value="Leticia">Leticia</option>
+                        <option value="La Ceja">La Ceja</option>
+                        <option value="Manizales">Manizales</option>
+                        <option value="Medellín y área metropolitana">Medellín y área metropolitana</option>
+                        <option value="Montería">Montería</option>
+                        <option value="Montenegro">Montenegro</option>
+                        <option value="Neiva">Neiva</option>
+                        <option value="Palmira">Palmira</option>
+                        <option value="Pasto">Pasto</option>
+                        <option value="Pereira">Pereira</option>
+                        <option value="Popayán">Popayán</option>
+                        <option value="Pijao">Pijao</option>
+                        <option value="Piedecuesta">Piedecuesta</option>
+                        <option value="Quimbaya">Quimbaya</option>
+                        <option value="Rionegro">Rionegro</option>
+                        <option value="Santa Marta">Santa Marta</option>
+                        <option value="Salento">Salento</option>
+                        <option value="Sincelejo">Sincelejo</option>
+                        <option value="Tunja">Tunja</option>
+                        <option value="Valledupar">Valledupar</option>
+                        <option value="Villavicencio">Villavicencio</option>
+                        <option value="Otra">Otra</option>
+                      </select>
+                  </div>
+                </div>
+                <div class="siguiente hidden-xs">
+                  <a  onclick="validador(6), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-ciudad'});">
+                    <span class="siguiente_txt">Siguiente</span>
+                    <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                  </a>
+                  <!-- <a onclick="validador(6)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="formulario stage_7 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                  Celular del empresario*
+                </div>
+                <div class="campo">
+                    <input type="text" id="celular" name="celular" value="" autocomplete="off" onfocusout="numero_validacion(this)" onkeypress="return solonumero(event)" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'celular'});">
+                </div>
+                <div class="siguiente visible-xs" style="padding-top: 11px; padding-bottom: 0px;">
+                  <a onclick="enviar_mobile();" class="visible-xs enviar_mobile" style="width: 100%;">Enviar código</a>
+                </div>
+              </div>
+
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(7), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-celular'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(7)">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+              </div>
+            </div>
+
+          </div>
+          <div class="formulario stage_8 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title">
+                  Por favor, digita el código de validación que hemos enviado a tu celular
+                </div>
+                <div class="campo">
+                    <input type="text" id="verificar" name="verificar" value="" autocomplete="off" onclick="dataLayer.push({ 'accion': 'input','event': 'form-landing-empresas','etiqueta': 'Codigo-validacion'});" onfocusout="numero_validacion(this)" onkeypress="return solonumero(event)">
+                </div>
+                <div class="siguiente visible-xs" style="    padding-top: 11px;padding-bottom: 0px;">
+                  <a onclick="verificar_mobile();" class="visible-xs verificar_mobile" style="width: 100%;">Verificar código</a>
+                </div>
+                <div class="campo_2">
+                    Si no te ha llegado el código de validación, <strong onclick="reenviar(), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'No-codigo'});">da clic aquí</strong>
+                </div>
+              </div>
+
+              <div class="siguiente hidden-xs">
+                <a  onclick="validador(8),validar_asesoria(), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-codigo'});">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(8),validar_asesoria()">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+              </div>
+            </div>
+
+          </div>
+          <div class="formulario stage_9 disable animated bounceInLeft">
+            <div class="pasos">
+              <div class="inputs">
+                <div class="title color_title asesorias_campo">
+                  ¿Cómo quieres recibir la asesoría?
+                </div>
+                <div class="campo asesorias_campo">
+                  <div class="asesoria">
+                    <label class="radio">
+                    <input name="tipo_asesoria" type="radio" value="virtual" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'asesoria'});">
+                    <span>Asesoría <strong>virtual</strong> </span>
+                    </label>
+                    <label class="radio">
+                    <input name="tipo_asesoria" type="radio" value="presencial" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'asesoria'});">
+                    <span>Asesoría <strong>presencial</strong></span>
+                    </label>
+                  </div>
+                    <!-- <input type="text" id="tipo_asesoria" name="tipo_asesoria" value=""> -->
+                </div>
+                <div class="campo_2 campo_3">
+                  <label class="container">Acepto <a  target="_blank" href="https://www.segurossura.com.co/Paginas/legal/politica-privacidad-datos.aspx ">política de privacidad y tratamiento</a><br> de datos personales registrados en este sitio
+                  <input type="checkbox" name="acepto" id="acepto" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Acepta-politicas-seguridad'});">
+                  <span class="checkmark"></span>
+                  </label>
+                </div>
+                <div class="g-recaptcha" data-sitekey="6Le_am4UAAAAAOCDyuKc8FT0hirLES8i0in4BZ1r" onclick="dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'captcha'});"></div>
+              </div>
+
+              <div class="siguiente">
+                <a  onclick="validador(9),save(), dataLayer.push({ 'accion': 'clic','event': 'form-landing-empresas','etiqueta': 'Siguiente-en-paso-asesoria'});" class="hidden-xs">
+                  <span class="siguiente_txt">Siguiente</span>
+                  <span class="fa fa-angle-right fa-lg" aria-hidden="true"></span>
+                </a>
+                <!-- <a  onclick="validador(9),save()" class="hidden-xs">Siguiente<i class="fa fa-angle-right fa-lg" aria-hidden="true"></i></a> -->
+                <a onclick="save()" class="visible-xs">Enviar</a>
+              </div>
+            </div>
+
+          </div>
+        </form>
+      </section>
+      <section class="cierre_img hidden-xs animated bounceInLeft" style="display:none">
+        <img src="images/cierre_index_03.png" alt="">
+        <br>
+        <a href="https://www.segurossura.com.co/paginas/default.aspx" target="_blank"><img src="images/cierre_index_07.png" alt=""></a>
+      </section>
+      <section class="redes-registrado2" style="display:none">
+        <div class="">
+          <ul>
+            <div class="cuadro_redes">
+              <li>SÍGUENOS EN</li>
+              <li><a href="https://www.facebook.com/SegurosSURAColombia/" target="_blank"><i class="fa fa-facebook-official" aria-hidden="true"></i></a></li>
+              <li><a href="https://twitter.com/segurossura?lang=es" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.youtube.com/channel/UC_voqvWCPExU_khvJHFbW_g" target="_blank"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+              <li class="surablog"><a href="https://blog.segurossura.com.co/Paginas/Inicio.aspx" target="_blank" >SURA/BLOG</a></li>
+            </div>
+          </ul>
+        </div>
+      </section>
+      <section class="cierre">
+          <div class="has_registrado">
+            <h3>¡HAS QUEDADO REGISTRADO!</h3>
+          </div>
+          <div class="redes-registrado">
+            <ul>
+              <li>SÍGUENOS EN</li>
+              <li><a href="https://www.facebook.com/SegurosSURAColombia/" target="_blank"><i class="fa fa-facebook-official" aria-hidden="true"></i></a></li>
+              <li><a href="https://twitter.com/segurossura?lang=es" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.youtube.com/channel/UC_voqvWCPExU_khvJHFbW_g" target="_blank"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+              <li><a href="https://blog.segurossura.com.co/Paginas/Inicio.aspx" target="_blank">SURA/BLOG</a></li>
+            </ul>
+          </div>
+      </section>
+      <div class="tigre_sura">
+        <img src="images/tigre_03.png" alt="">
+      </div>
+      <section class="footer">
+          Copyright © 2018. Todos los derechos reservados | <a href="https://www.segurossura.com.co/Paginas/legal/politica-privacidad-datos.aspx" target="_blank">Política de privacidad y ley de datos personales</a>  | <a target="_blank" href="https://www.segurossura.com.co/paginas/default.aspx?utm_source=empresariosura&utm_medium=footer&utm_campaign=empresarial-2018">segurossura.com.co</a><br>Comunícate con nosotros al 437 88 88 si estás en Medellín, Bogotá o Cali; al 01 8000 51 8888 en el resto del país o al #888 sin costo desde tu celular.
+      </section>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/save.js"></script>
+    <script src="js/save_mobile.js"></script>
+    <script src="js/ciudades.js"></script>
+    <script src="js/save_saleforce.js"></script>
+    <script src="js/asesores.js"></script>
+
+    <script>
+
+        function texto_validacion(me) {
+
+          valor = me.value;
+          console.log(valor);
+          // if(valor==''){
+          //
+          // }else if(valor==' '|| valor=='  '){
+          //   // alert('hay un espacio');
+          //   //alert("Por favor coloca caracteres validos (espacio no valido)");
+          //   valor = $(me).val('');
+          //   return false;
+          //
+          // }
+          if (valor.trim() == "") {
+            alert("Por favor valida que el campo se encuentre lleno.")
+            valor = $(me).val('');
+          }else{
+            if (!/^([a-zA-ZÀ-ÿ ']*)$/g.test(valor)) {
+              alert("Por favor coloca caracteres validos");
+              console.log('no valido');
+              valor = $(me).val('');
+              // valor.focus();
+              return false;
+            }
+
+          }
+
+        }
+        function numero_validacion(me) {
+          valor = me.value;
+          console.log(valor);
+          if(valor==''){
+
+          }else{
+            if (!/^[0-9]+$/g.test(valor)) {
+              alert("Por favor coloca caracteres validos");
+              console.log('no valido');
+              valor = $(me).val('');
+              // $(this).val('');
+              // $(this).focus();
+              // this.name.focus();
+              return false;
+            }
+          }
+
+        }
+        function soloLetras(e) {
+            key = e.keyCode || e.which;
+            tecla = String.fromCharCode(key).toLowerCase();
+            letras = " áéíóúabcdefghijklmnñopqrstuvwxyz";
+            especiales = "8-37-39-46";
+
+            tecla_especial = false
+            for (var i in especiales) {
+                if (key == especiales[i]) {
+                    tecla_especial = true;
+                    break;
+                }
+            }
+
+            if (letras.indexOf(tecla) == -1 && !tecla_especial) {
+                return false;
+            }
+        }
+    </script>
+    <script type="text/javascript">
+        // function validar_nit_lenght(){
+        //   if (nit_empresa.length >= 1 && nit_empresa.length <= 3) {
+        //     alert("El número de identificación se encuentra incompleto");
+        //     $("#nit_empresa").val("");
+        //   }else {
+
+        //   }
+        // }
+    </script>
+    <script>
+        function solonumero(e) {
+            key = e.keyCode || e.which;
+            tecla = String.fromCharCode(key).toLowerCase();
+            letras = "0123456789";
+            especiales = [8, 37, 39, 46];
+
+            tecla_especial = false
+            for (var i in especiales) {
+                if (key == especiales[i]) {
+                    tecla_especial = true;
+                    break;
+                }
+            }
+
+            if (letras.indexOf(tecla) == -1 && !tecla_especial)
+                return false;
+        }
+
+    </script>
+    <!-- CONTROL VIDEO -->
+    <script type="text/javascript">
+      function window_onload() {
+        var video_inicial = document.getElementById("myVideo");
+        var video_mobile = document.getElementById("myVideo2");
+        ancho_video = screen.width;
+        console.log(ancho_video);
+        if(ancho_video < 600){
+          console.log('entro');
+          video_inicial.pause();
+          video_mobile.play();
+          $(".google-captcha").attr("src", "https://www.google.com/recaptcha/api.js");
+        }else {
+          video_inicial.play();
+          video_mobile.pause();
+        }
+      };
+    </script>
+    <script type="text/javascript">
+      // PRECARGADOR
+      document.onreadystatechange = function() {
+          if (document.readyState === "complete") {
+              $("#panel_left").addClass("panel_left");
+              $("#panel_right").addClass("panel_right");
+              $("#loader").addClass("loaded-circle");
+              $("#loader-img").addClass("loaded-img");
+              $("#preloader").addClass("loaded-img");
+          }
+      }
+    </script>
+    <script type="text/javascript">
+    function playvideo(){
+      $(".plavideo").css("display", "none");
+      $(".videoloop").css("display", "none");
+      $("#myVideo").append("<source src='video/SURA_Landig_30ago_EXP_02.mp4' type='video/mp4'>");
+    }
+    </script>
+    <script>
+    function removemute() {
+      // $("#myVideo").removeAttr("muted");
+      console.log('video');
+
+    }
+    function ciudad_mobile(este) {
+
+      // var ciudad = $("input[name='ciudad']").val();
+      // console.log();
+      if(este.value==='Otra'){
+
+        $('.asesorias_campo').hide();
+        $(".campo_2.campo_3").css("margin-top", "0");
+        tipo='virtual';
+
+      }else {
+        // alert('suerte');
+      }
+    }
+    // $("body").mouseover(function(){
+    //   $("#myVideo").prop('muted', false);
+    //   var vid = document.getElementById("myVideo");
+    //   vid.volume = 0.10;
+    //   console.log('subiendo volumen');
+    // });
+    // function validar_input() {
+    //   // NOMBRE
+    //   if (valor.trim() == "") {
+    //     alert("Por favor valida que el campo se encuentre lleno.")
+    //     valor.val('');
+    //   } else {
+    //   }
+    //   // APELLIDO
+    //   if ($('#nombre').val().trim() == "") {
+    //     alert("Por favor valida que el campo se encuentre lleno.")
+    //     $('#nombre').val('');
+    //   } else {
+    //   }
+    // }
+    </script>
+  </body>
+</html>

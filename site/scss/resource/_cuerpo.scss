@@ -1,0 +1,314 @@
+body{
+  overflow-x: hidden;
+}
+a {
+  &:hover{
+    text-decoration: none;
+    color: none;
+  }
+}
+.videomobile {
+    width: 100%;
+}
+// HEADER
+.color_title{
+  background: rgba(241,111,92,1);
+  background: -moz-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+  background: -webkit-gradient(left top, right top, color-stop(0%, rgba(241,111,92,1)), color-stop(0%, rgba(0,180,208,1)), color-stop(28%, rgba(0,180,208,1)), color-stop(79%, rgba(10,99,172,1)), color-stop(91%, rgba(4,89,168,1)), color-stop(100%, rgba(4,89,168,1)));
+  background: -webkit-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+  background: -o-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+  background: -ms-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+  background: linear-gradient(to right, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f16f5c', endColorstr='#0459a8', GradientType=1 );
+}
+.siguiente a {
+    cursor: pointer;
+}
+.header{
+  color: $color_blanco;
+  width: $w100;
+  position: relative;
+  z-index: 999;
+  & .seguros {
+    background: $azul_sura;
+    font-family: $fuente_light;
+    font-weight: bold;
+  }
+  & .logos, .seguros{
+    padding: 0px 95px 0px 95px;
+  }
+  & .logos {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: $color_blanco;
+  }
+  .seguros {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+}
+// CUERPP VIDEO
+#myVideo {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 90%;
+    top: 58vw;
+    zoom: 0.1;
+}
+.formulario {
+    width: 100%;
+    position: absolute;
+    margin-top: 14vw;
+    padding: 0px 95px 0px 95px;
+}
+.pasos{
+      width: 29%;
+      & .siguiente {
+      text-align: right;
+        & a{
+          color: $color_azul;
+          font-size: $font_desktop;
+          font-family: $fuente_bold;
+          &:focus{
+            text-decoration: none;
+          }
+        }
+      }
+      & .fa {
+         background: $color_azul;
+         color: #ffffff;
+         padding: 4px 10px 4px 10px;
+         margin-left: 7px;
+     }
+}
+.inputs {
+    padding-bottom: 5px;
+    padding-top: 20px;
+    & .title{
+      color: $color_blanco;
+      padding: 8px 20px 8px 20px;
+      font-family: $fuente_light;
+      font-size: $font_desktop;
+    }
+    & .campo {
+      & input{
+        width: $w100;
+        outline: none;
+        padding: 6px 20px 6px 20px;
+        background: #ffffffad;
+        border: none;
+        font-size: $font_desktop;
+        font-family: $fuente_light;
+      }
+    }
+}
+.cuerpo {
+    height: 61.4vw;
+}
+.footer {
+    text-align: center;
+    background: $azul_sura;
+    color: $color_blanco;
+    font-family: $fuente_medium;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    z-index: 999;
+    position: relative;
+}
+.active{
+  display: block!important;
+}
+.disable{
+  display: none;
+}
+// chekck
+.container {
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 22px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-size: 18px;
+    font-family: $fuente_light;
+    color: #0b57a2;
+}
+
+/* Hide the browser's default checkbox */
+.container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    left: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: transparent;
+    border: solid #0b57a2 1px;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .checkmark {
+    background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.container input:checked ~ .checkmark {
+    background-color: transparent;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* Show the checkmark when checked */
+.container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+/* Style the checkmark/indicator */
+.container .checkmark:after {
+    left: 9px;
+    top: 5px;
+    width: 5px;
+    height: 10px;
+    border: solid #0b57a2;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+.stage_5 .campo {
+    background: #ffffffad;
+    padding-top: 12px;
+    padding-bottom: 4px;
+    padding-left: 13px;
+}
+ul#ui-id-1 {
+    position: absolute!important;
+    background: #ffffffad;
+    padding-left: 23px;
+    max-height: 300px;
+    overflow: auto;
+    & li{
+      list-style: none;
+      padding-top: 6px;
+      padding-bottom: 6px;
+      cursor: pointer;
+      font-family: $fuente_medium;
+      color: $azul_input;
+    }
+}
+.ui-helper-hidden-accessible {
+    display: none;
+}
+.campo_2 {
+    width: 100%;
+    outline: none;
+    padding: 6px 20px 6px 20px;
+    background: #ffffffad;
+    border: none;
+    font-size: 17px;
+    margin-top: 8px;
+    color: $azul_input;
+    font-family: $fuente_light;
+}
+.radio {
+  display: block;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+  text-align: left;
+}
+.radio + .radio {
+  margin-top: 7px;
+}
+.radio input {
+  display: none;
+}
+.radio input + span {
+  display: inline-block;
+  position: relative;
+  padding-left: 20px;
+}
+.radio input + span:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border-radius: 50%;
+  margin-right: 5px;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+.radio input + span:after {
+  content: '';
+  display: block;
+  width: 10px;
+  height: 10px;
+  background: #222;
+  position: absolute;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  opacity: 0;
+  -webkit-transform: scale(0, 0);
+          transform: scale(0, 0);
+  transition: all 0.2s cubic-bezier(0.64, 0.57, 0.67, 1.53);
+}
+.radio input:checked + span:after {
+  opacity: 1;
+  -webkit-transform: scale(1, 1);
+          transform: scale(1, 1);
+}
+.asesoria {
+    outline: none;
+    padding: 6px 20px 6px 20px;
+    background: #ffffffad;
+    border: none;
+    margin-top: 0;
+    font-size: 17px;
+    color: $azul_input;
+    font-family: $fuente_light;
+    & strong {
+      font-family: $fuente_bold;
+    }
+}
+.campo_2.campo_3 {
+    margin-top: 111px;
+}
+.campo_2.campo_3 label.container {
+    font-size: 15px;
+    margin-top: 12px;
+}
+.procesos {
+    position: fixed;
+    bottom: 73px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    text-align: center;
+    -vendor-animation-duration: 10s;
+    -vendor-animation-delay: 10s;
+    -vendor-animation-iteration-count: infinite;
+}

@@ -1,0 +1,185 @@
+// var rcf = document.getElementsByName('recaptcha_challenge_field')[0].value;
+// var google = document.getElementsByName('recaptcha_response_field')[0].value;
+
+// setInterval(firstsave, 1000);
+
+
+
+function firstsave(){
+
+  if(name!=''&&apellido!=''&&correo!=''){
+
+    $.post('save.php',{},function(){
+
+    });
+  }
+}
+
+
+function save(){
+  var name = $("input[name='nombre']").val();
+  var apellido = $("input[name='apellido']").val();
+  var correo = $("input[name='correo']").val();
+  var empresa = $("input[name='empresa']").val();
+  var nit_empresa = $("input[name='nit_empresa']").val();
+  var asesor = $("input[name='asesor']").val();
+  var numero_empleado = $("#numero_empleado").val();
+  var ciudad = $("input[name='ciudad']").val();
+  var celular = $("input[name='celular']").val();
+  var acepto = $("input[name='acepto']").val();
+  // var tipo = $("input[name='tipo_asesoria']").val();
+
+  var interes='';
+
+  if ($('.interes1').is(":checked")) {
+    interes = interes + $('.interes1').val()+';';
+  }
+  if ($('.interes2').is(":checked")) {
+    interes = interes + $('.interes2').val()+';';
+  }
+  if ($('.interes3').is(":checked")) {
+    interes = interes + $('.interes3').val()+';';
+  }
+  if ($('.interes4').is(":checked")) {
+    interes = interes + $('.interes4').val()+';';
+  }
+  if ($('.interes5').is(":checked")) {
+    interes = interes + $('.interes5').val()+';';
+  }
+
+  var tipo = $('input[name=tipo_asesoria]:checked').val();
+
+
+  console.log(interes);
+  // var google = $(".g-recaptcha-response").val();
+  var google = grecaptcha.getResponse();
+  // console.log(google);
+
+  // function final_form(){
+  if($('.asesorias_campo').css('display') == 'none'){
+    if(tipo==undefined){
+      tipo=' ';
+      preval();
+    }
+  }else{
+    if($('input[name=tipo_asesoria]').is(":checked")){
+      preval();
+    }else{
+      alert('Por favor marque algún tipo de asesoría.')
+    }
+  }
+    function preval(){
+      if ($('#acepto').is(":checked") ) {
+        if (google.length == 0) {
+          alert("Por favor validar el captcha");
+          video.currentTime = 212;
+        }
+        else {
+          $.post('save.php',{name:name,
+                            apellido:apellido,
+                            correo:correo,
+                            empresa:empresa,
+                            nit_empresa:nit_empresa,
+                            asesor:asesorCodigo,
+                            numero_empleado:numero_empleado,
+                            ciudad:ciudad,
+                            celular:celular,
+                            tipo_asesoria:tipo,
+                            intereses:interes,
+                            acepto:acepto,
+                            grecaptcharesponse:google
+                  },function(data){
+                    saleforce();
+                    // console.log(data);
+                    $(".stage_9").removeClass("active");
+                    $(".stage_9").addClass("disable");
+                    $(".procesos").css("display", "none")
+                    $(".redes-registrado2").css("display", "block")
+                  });
+          video.currentTime = 169;
+          $(".stage_9").hide();
+        }
+      }
+      else {
+        alert("Por favor marque los términos y condiciones");
+      }
+    }
+
+    function saleforce(){
+      function id_ciudad(ciudad_search){
+        var ciudad = [
+          ['Armenia',  	"a0663000000JAUKAA4"],
+          ['Barranquilla', 	"a0663000000J9vTAAS"],
+          ['Bogotá', 	"a0663000000J9oDAAS"],
+          ['Bucaramanga', "a0663000000J9PTAA0"],
+          ['Cali', "a0663000000J9WuAAK"],
+          ['Cartagena de Indias', 	"a0663000000J9vXAAS"],
+          ['Ibagué', "a0663000000J9gNAAS"],
+          ['Leticia', 	"a0663000000J9glAAC"],
+          ['Manizales',  	"a0663000000J7jsAAC"],
+          ["Medellín y área metropolitana",	"a0663000000J9wWAAS"],
+          ['Montería', 	"a0663000000J8zqAAC"],
+          ['Neiva', 	"a0663000000JAWZAA4"],
+          ['Pereira', 	"a0663000000JAhSAAW"],
+          ['Popayán', 	"a0663000000JAbuAAG"],
+          ['Santa Marta', 	"a0663000000J8xCAAS"],
+          ['Sincelejo', 	"a0663000000JAF8AAO"],
+          ['Tunja', 			"a0663000000J7h3AAC"],
+          ['Valledupar'	, "a0663000000J84HAAS"],
+          ['Villavicencio', "a0663000000J9JWAA0"],
+          ['Apartadó', "a0663000000JAIPAA4"],
+          ['Rionegro', "a0663000000J9ndAAC"],
+          ['Cúcuta', "a0663000000J84jAAC"],
+          ['Cartago', "a0663000000J7v1AAC"],
+          ['El espinal', "a0663000000J9gQAAS"],
+          ['Buga', "a0663000000J9gWAAS"],
+          ['Pasto', "a0663000000J8bxAAC"],
+          ['Palmira', "a0663000000J8cQAAS"]
+        ]
+        for(i = 0; i < ciudad.length;i++){
+          if(ciudad[i][0]==ciudad_search){
+            // console.log(ciudad[i]);
+            return ciudad[i][1];
+            console.log(ciudad[i][1]);
+          }
+          // if(ciudad[i] == ciudad_search){
+          //
+          // }
+        }
+      }
+      console.log(asesorCodigo);
+      $.ajax({
+
+      url: 'https://test.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8',
+      data: {oid:'00D630000004jtm',
+      first_name:name,
+      last_name:apellido,
+      email:correo,
+      lead_source:'Landing empresariales',
+      company:empresa,
+      '00Nd0000004DBal':nit_empresa,
+      '00N63000003gBMK':asesorcod,
+      employees:numero_empleado,
+      city:id_ciudad(ciudad),
+      '00N63000001ePyA':celular,
+      '00N63000003nHqE':tipo,
+      '00N63000003mvmq':interes,
+      recordType:'012d0000000g5C8',
+      acepto:acepto,
+      debug:1,
+      debugEmail:'correo-pruebas@ejemplo.com'},
+      type: 'POST',
+      crossDomain: true,
+      dataType: 'jsonp'
+      // success: function() { alert("Success saleforce"); },
+      // error: function() { alert('Failed! saleforce'); }
+      // beforeSend: setHeader
+      });
+    }
+
+  // }
+  // alert(google);
+  // console.log(google);
+
+
+}

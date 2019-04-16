@@ -1,0 +1,32 @@
+// FUENTES
+@font-face {
+   font-family: DIN-Light;
+   font-style: normal;
+   font-weight: normal;
+   src: url(../fonts/DIN/DIN-Light.ttf);
+}
+@font-face {
+   font-family: DIN-Bold;
+   font-style: normal;
+   font-weight: normal;
+   src: url(../fonts/DIN/DIN-Bold.ttf);
+}
+@font-face {
+   font-family: DIN-Medium;
+   font-style: normal;
+   font-weight: normal;
+   src: url(../fonts/DIN/DIN-Medium.ttf);
+}
+@font-face {
+   font-family: DINOT-Medium;
+   font-style: normal;
+   font-weight: normal;
+   src: url(../fonts/DIN/DINOT-Medium.ttf);
+}
+// VALORES
+$fuente_light: DIN-Light;
+$fuente_bold: DIN-Bold;
+$fuente_medium: DINOT-Medium;
+
+// TAMAÑOS
+$font_desktop: 20px;

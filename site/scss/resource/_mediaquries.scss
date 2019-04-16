@@ -1,0 +1,79 @@
+@media only screen and (max-height: 601px)  {
+  .footer {
+    position: relative!important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  body {
+      background: #e7e7e8;
+  }
+  .cuerpo {
+    padding-left: 13px;
+    padding-right: 13px;
+    height: auto;
+}
+  // VIDEO
+  #myVideo {
+  position: relative;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: auto;
+  top: 0;
+  zoom: 0.1;
+}
+.pasos {
+    width: 100%;
+}
+.formulario {
+    width: 100%;
+    position: relative;
+    margin-top: 0vw;
+    padding: 0px;
+}
+.bounceInLeft {
+    -webkit-animation-name: nada;
+    animation-name: nada;
+}
+.disable {
+    display: block;
+}
+.animated {
+    -webkit-animation-duration: 0s;
+    animation-duration: 0s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+}
+.campo_2.campo_3 {
+    margin-top: 8px;
+}
+.pasos .siguiente {
+    text-align: center;
+    padding: 35px 0 35px 0px;
+    & a{
+      background: rgba(241,111,92,1);
+      background: -moz-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+      background: -webkit-gradient(left top, right top, color-stop(0%, rgba(241,111,92,1)), color-stop(0%, rgba(0,180,208,1)), color-stop(28%, rgba(0,180,208,1)), color-stop(79%, rgba(10,99,172,1)), color-stop(91%, rgba(4,89,168,1)), color-stop(100%, rgba(4,89,168,1)));
+      background: -webkit-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+      background: -o-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+      background: -ms-linear-gradient(left, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+      background: linear-gradient(to right, rgba(241,111,92,1) 0%, rgba(0,180,208,1) 0%, rgba(0,180,208,1) 28%, rgba(10,99,172,1) 79%, rgba(4,89,168,1) 91%, rgba(4,89,168,1) 100%);
+      filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f16f5c', endColorstr='#0459a8', GradientType=1 );
+      padding: 10px 55px 10px 55px;
+      color: #fff;
+    }
+}
+.footer {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 1300px) and (min-width: 700px)  {
+  .footer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+  }
+  #myVideo {
+    min-height: 90%;
+  }
+}

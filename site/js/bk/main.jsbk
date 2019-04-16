@@ -1,0 +1,299 @@
+// VARIABLES GLOBAL
+var video = document.querySelector('video');
+// INICIA VIDEO
+video.currentTime = 4;
+state = 0;
+// TIEMPO DEL VIDEO
+function intToString(time) {
+    return (parseInt(time) < 10 ? ("0" + time) : time);
+}
+
+function secondsToTime(secs) {
+
+    //hours
+    var hours = Math.floor(secs / (60 * 60));
+
+    //minutes
+    var divisor_for_minutes = secs % (60 * 60);
+    var minutes = Math.floor(divisor_for_minutes / 60);
+
+    //sends
+    var divisor_for_seconds = divisor_for_minutes % 60;
+    var seconds = Math.ceil(divisor_for_seconds);
+
+    //Set as json type’s object
+    var obj = {
+        "h": intToString(hours),
+        "m": intToString(minutes),
+        "s": intToString(seconds)
+    };
+
+    return obj;
+}
+// ACTIVAR Y DESACTIVAR
+function a(stage) {
+    $(stage).removeClass('disable');
+    $(stage).addClass('active ');
+
+}
+
+function d(stage) {
+    $(stage).removeClass('active');
+    $(stage).addClass('disable');
+}
+// ERRORES
+function errores(error) {
+    video.currentTime = 212;
+    if (error == undefined) {
+      alert("Por favor verifica los datos.");
+    }else {
+      alert(error);
+    }
+}
+var tiempo = 0;
+
+function validar_email(email)
+{
+    var regex = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    return regex.test(email) ? true : false;
+}
+// VIDEO
+video.addEventListener("timeupdate",
+    function() {
+        var currSec = video.currentTime;
+        var c_time = secondsToTime(currSec);
+        console.log(parseInt(currSec));
+        nombre = $('#nombre').val();
+        apellido = $('#apellido').val();
+        correo = $('#correo').val();
+        empresa = $('#empresa').val();
+        nit_empresa = $('#nit_empresa').val();
+        asesor = $('#asesor').val();
+        interes = $('.interes').val();
+        numero_empleado = $('#numero_empleado').val();
+        ciudad = $('#ciudad').val();
+        celular = $('#celular').val();
+        verificar = $('#verificar').val();
+
+        // CONDICIONALES
+        // INICIALIZACIÓN
+        // function inicio(){
+        //   if (parseInt(currSec) == '5' && state == 0) {
+        //       video.play();
+        //       video.currentTime = 6;
+        //   }
+        // }
+        // setTimeout(inicio, 4000);
+        if (parseInt(currSec) == '29') {
+            a('.stage_1');
+
+        }
+        if (parseInt(currSec) == '29') {
+            a('.stage_1');
+
+        }
+        if (parseInt(currSec) == '4' && state == 0) {
+            video.play();
+            video.currentTime = 5;
+        }
+        if (parseInt(currSec) == '5' && state == 0) {
+            video.play();
+            video.currentTime = 6;
+        }
+        // STAGE 1
+        if (parseInt(currSec) == '40' && state == 0) {
+            video.play();
+            video.currentTime = 34;
+        }
+        // STAGE 2
+        if (parseInt(currSec) == '52' && state == 0) {
+            video.play();
+            video.currentTime = 44;
+
+        }
+        // STAGE 3
+        if (parseInt(currSec) == '80' && state == 0) {
+            video.play();
+            video.currentTime = 64;
+        }
+        // STAGE 4
+        if (parseInt(currSec) == '94' && state == 0) {
+            video.play();
+            video.currentTime = 92;
+        }
+        // STAGE 5
+        if (parseInt(currSec) == '110' && state == 0) {
+            video.play();
+            video.currentTime = 106;
+        }
+        // STAGE 6
+        if (parseInt(currSec) == '121' && state == 0) {
+            video.play();
+            video.currentTime = 119;
+        }
+        // STAGE 7
+        if (parseInt(currSec) == '134' && state == 0) {
+            video.play();
+            video.currentTime = 128;
+        }
+        // STAGE 8
+        if (parseInt(currSec) == '147' && state == 0) {
+            video.play();
+            video.currentTime = 141;
+        }
+        // STAGE 8
+        if (parseInt(currSec) == '168' && state == 0) {
+            video.play();
+            video.currentTime = 162;
+        }
+        // STAGE 9
+        if (parseInt(currSec) == '178' && state == 0) {
+            video.pause();
+        }
+        activarstage(parseInt(currSec));
+        // console.log(state);
+        // console.log(parseInt(currSec));
+        tiempo = parseInt(currSec);
+        console.log(tiempo);
+
+    });
+
+function cambiodeestado() {
+    state = 0;
+}
+
+function activarstage(sec) {
+    if (sec == 43) {
+        a('.stage_2');
+    }
+    if (sec == 59) {
+        a('.stage_3');
+    }
+    if (sec == 87) {
+        a('.stage_4');
+    }
+    if (sec == 103) {
+        a('.stage_5');
+    }
+    if (sec == 117) {
+        a('.stage_6');
+    }
+    if (sec == 125) {
+        a('.stage_7');
+    }
+    if (sec == 138) {
+        a('.stage_8');
+    }
+    if (sec == 152) {
+        a('.stage_9');
+    }
+    //////////////////////
+    if (sec == 185) {
+        video.currentTime = 182;
+    }
+    if (sec == 216) {
+        video.currentTime = 212;
+    }
+    if (sec == 223) {
+        video.currentTime = 218;
+    }
+}
+
+function intereses() {
+    video.currentTime = 218;
+}
+
+function tiempo_espera() {
+    video.currentTime = 182;
+}
+/////////////////////////
+function validador(stage) {
+    if (stage == 1) {
+        if (nombre != '' && apellido != '') {
+            state = 1;
+            video.currentTime = 34;
+            d('.stage_1');
+            setTimeout(cambiodeestado, 8000);
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            errores();
+
+        }
+    }
+    if (stage == 2) {
+        state = 1
+        video.currentTime = 53;
+        if( validar_email(correo)) {
+          // alert("El email es correcto");
+            d('.stage_1');
+            d('.stage_2');
+            // a('.stage_3');
+            setTimeout(cambiodeestado, 8000);
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            // alert("El email NO es correcto");
+            errores("Por favor verifica el correo");
+        }
+    }
+    if (stage == 3) {
+
+        if (empresa != '' && nit_empresa != '') {
+            video.currentTime = 81;
+            d('.stage_1');
+            d('.stage_2');
+            d('.stage_3');
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            errores();
+        }
+    }
+    if (stage == 4) {
+        video.currentTime = 95;
+        d('.stage_4');
+        setTimeout(intereses, 40000);
+    }
+    if (stage == 5) {
+        if ($('.interes').is(':checked') ) {
+          video.currentTime = 111;
+          d('.stage_5');
+          setTimeout(tiempo_espera, 90000);
+        }else {
+            errores();
+        }
+    }
+    if (stage == 6) {
+
+        if (numero_empleado != '' && ciudad != '') {
+            video.currentTime = 122;
+            d('.stage_6');
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            errores();
+        }
+    }
+    if (stage == 7) {
+
+        if (celular != '') {
+            video.currentTime = 135;
+            d('.stage_7');
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            errores();
+        }
+    }
+    if (stage == 8) {
+
+        if (verificar != '') {
+            video.currentTime = 148;
+            d('.stage_8');
+            setTimeout(tiempo_espera, 90000);
+        } else {
+            errores();
+        }
+    }
+    if (stage == 9) {
+        video.currentTime = 169;
+        d('.stage_9');
+    }
+}
+// VALIDACIÓN
