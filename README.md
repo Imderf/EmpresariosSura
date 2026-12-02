@@ -69,5 +69,6 @@ Los archivos originales se conservan en privado.
 
 ## Créditos
 
+- **Arquitectura del software:** Kevin España, McCANN Colombia.
 - **Desarrollo web:** Imderf Ríos, McCANN Colombia.
 - **Cliente:** Seguros SURA Colombia. Marca, video y contenidos pertenecen a SURA.
